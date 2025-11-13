@@ -222,6 +222,7 @@ class HeaderBag implements \IteratorAggregate, \Countable
      *
      * @return bool true if the directive exists, false otherwise
      */
+     #[\ReturnTypeWillChange]
     public function hasCacheControlDirective(string $key)
     {
         return \array_key_exists($key, $this->cacheControl);
@@ -252,6 +253,7 @@ class HeaderBag implements \IteratorAggregate, \Countable
      *
      * @return \ArrayIterator An \ArrayIterator instance
      */
+     #[\ReturnTypeWillChange]
     public function getIterator()
     {
         return new \ArrayIterator($this->headers);
@@ -262,6 +264,7 @@ class HeaderBag implements \IteratorAggregate, \Countable
      *
      * @return int The number of headers
      */
+     #[\ReturnTypeWillChange]
     public function count()
     {
         return \count($this->headers);
